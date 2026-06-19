@@ -14,7 +14,7 @@ We hope you have found travel and a place to stay...
 ### Preparation
 
 - To introduce us to each other **fill out a slide in this** [Presentation](https://docs.google.com/presentation/d/18i3gkQKlTfYIljk-VXRBZJDgKmcoeGfN7L-49tcx48o/edit?usp=sharing). We will use it for an introduction Monday.
-- In the [Preparation](Preparation) folder:
+- In the [Preparation](../Preparation) folder:
   - **Read through** the "Introduction_to_time_series_analysis.pdf" containing what we hope is a soft and quick introduction to time series analysis.
   - **The three exercises** in the in end of the book:
     - **Linear regression models** is a basic step through of making a good linear regression model for the heat load of residential house.
