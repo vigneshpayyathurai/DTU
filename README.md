@@ -2,7 +2,7 @@
 
 This is the git with all messages and files provided for the summerschool. 
 
-**Messages** will be simple be put in the `/messages` folder as markdown files. Everytime a new message is send, we will send a mail to notify all participants.
+**Messages** will be simple be put in the [`Messages`](/Messages) folder as markdown files. Everytime a new message is send, we will send a mail to notify all participants.
 
 ## Getting started
 
