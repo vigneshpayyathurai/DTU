@@ -15,6 +15,7 @@ Then you can work on the files in your own repo and still get changes and new fi
 **Is there a way to have the fork on an another server, like keep a fork from gitlab on github?**
 
 Yes, absolutely! This is called cross-platform forking or more commonly just mirroring. Git itself is platform-agnostic, so you can have your "fork" on GitHub even if the original is on a self-hosted GitLab.
+
 How to do it
 
 Since you can't click a "Fork" button across platforms, you do it manually:
