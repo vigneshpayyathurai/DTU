@@ -1,6 +1,6 @@
 Dear all 02960 participants
 
-We are looking very much forward meeting you all next week!
+We are looking very much forward meeting you all next week! Quite exciting, actually ;)
 
 PLEASE NOTE that it is not in Copenhagen, it is in [Fredericia](https://02960.compute.dtu.dk/) (some thought it was in Copenhagen)!
 
