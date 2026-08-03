@@ -13,4 +13,5 @@ Check that you can run the preparation exercises [exLinearRegression](../Prepara
 In case you have questions, please mail pbac@dtu.dk.
 
 Best regards
-Henrik, Kyril and Peder
+Henrik, Kyril and Peder (which you will meet most days)
+  and George, Philip and Christian (which you will meet a few times)
