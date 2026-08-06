@@ -1,0 +1,6 @@
+# Figures produced by q5-9_mpc.jl
+figures/
+
+# Older runs wrote them next to the scripts
+mpc_overview.png
+mpc_sliding.gif
