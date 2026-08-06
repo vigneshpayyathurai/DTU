@@ -1,0 +1,34 @@
+{
+  "name": "MPC exercise (Julia)",
+
+  // Plain Ubuntu plus the official Julia feature.  The feature installs a
+  // pinned Julia rather than "whatever is latest", so everyone in the room
+  // resolves the same package versions as the Manifest.toml was made with.
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu-24.04",
+
+  "features": {
+    "ghcr.io/julialang/devcontainer-features/julia:1": {
+      "channel": "1.12"
+    }
+  },
+
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "julialang.language-julia"
+      ],
+      "settings": {
+        // Point the Julia extension at the exercise, so that Shift+Enter in
+        // q5-9_mpc.jl works without anyone having to activate anything.
+        "julia.environmentPath": "${containerWorkspaceFolder}/julia"
+      }
+    }
+  },
+
+  // Download and precompile everything while the container is being built,
+  // not in front of the class.  Plots/GR alone takes a couple of minutes the
+  // first time.
+  "postCreateCommand": "julia --project=julia -e 'using Pkg; Pkg.instantiate(); Pkg.precompile()'",
+
+  "remoteUser": "vscode"
+}
