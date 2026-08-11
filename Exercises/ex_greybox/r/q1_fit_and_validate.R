@@ -126,16 +126,15 @@ logpars2real(fit$par.fixed)
 # The default validation plot is simply
 plot(fit)
 
-# We don't want to take the first predictions into account, since the residuals can be high because of the initial state
-# So we remove the first three observations with the 'residual.burnin' argument.
-plot(fit, residual.burnin = 3)
+# Analyze the (standized) residuals 
+plot(fit)
 
 # However, it can be a real good idea to see the residuals with the inputs. This is done
 # with the argument 'residual.vs.obs.and.inputs'
-plot(fit, residual.vs.obs.and.inputs=TRUE, residual.burnin = 3)
+plot(fit, residual.vs.obs.and.inputs=TRUE)
 
 # The acf and cpgram plots can be manually created as follows:
-# Note that instead of a burn-in period, we can use the standardized residuals (in priciple we should use them)
+# We are using the standardized residuals
 residuals <- fit$residuals$residuals[ ,"YTi"] / fit$residuals$sd[ ,"YTi"]
 plot(residuals, type="l")
 # Plot the auto-correlation function and cumulated periodogram in a new window

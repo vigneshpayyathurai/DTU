@@ -1,4 +1,4 @@
-validateACF <- function(fit, residual.burnin=5){
+validateACF <- function(fit){
     residuals <- fit$residuals$residuals[ ,"YTi"] / fit$residuals$sd[ ,"YTi"]
     plot(residuals, type="l")
     # Plot the auto-correlation function and cumulated periodogram in a new window
