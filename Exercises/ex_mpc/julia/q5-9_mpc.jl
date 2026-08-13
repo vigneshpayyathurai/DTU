@@ -34,8 +34,8 @@ using Printf
 
 # include just runs the content of the jl file as it was raw lines of code
 include(joinpath(@__DIR__, "q3_model_setup.jl"));
-include(joinpath(@__DIR__, "setup_control_building.jl"));
-include(joinpath(@__DIR__, "setup_control_building_condensed.jl"));
+include(joinpath(@__DIR__, "functions", "setup_control_building.jl"));
+include(joinpath(@__DIR__, "functions", "setup_control_building_condensed.jl"));
 
 # Helper functions, kept out of the way in the functions/ folder
 include(joinpath(@__DIR__, "functions", "prbs.jl"));

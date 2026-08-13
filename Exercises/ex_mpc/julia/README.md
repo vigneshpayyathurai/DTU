@@ -1,40 +1,28 @@
-# Model Predictive Control of a building — Julia version
-
-Julia port of the R exercise in `../r/`, following the questions in
-`../ex_mpc.pdf`.  The building model is the two-state RC model described in
-`../building_description_see_part2.pdf`.
+## Installation 
+- Install the lattest version of julia for your OS :
+- https://julialang.org/downloads/
+- If using lvscode intall the julia extensions
+- From a terminal (or vscode terminal) activate the project locally
+  For this start julia from the terminal 
+```
+  $ julia # You might need to add julia to your PATH variables 
+```
+- Once julia open (you will see a welcome message), activate 
+  the local project, and instantiate (install all packages dependencies)
+```
+  julia> using Pkg 
+  julia> Pkg.activate(".")
+  julia> Pkg.instantiate(".")
+```
+- the last command will take time. It looks at the Project.toml and 
+  Manifest.toml files and install the exact packages (exact package
+  and exact version of the packages and all their dependencies). 
+- Done! 
 
 ## Running it
 
-`q5-9_mpc.jl` is meant to be run **interactively, block by block**: open it,
-put the cursor in a block and press Shift+Enter (VS Code) or Alt+Enter.  The
-`# %%` lines mark the blocks.  It walks through
-
-1. the settings you change from question to question
-2. the model of the building
-3. which inputs we control and which we only forecast
-4. the price signal and the noise
-5. **one MPC problem, built with a 4-step horizon and printed out in full**,
-   then solved by hand so you can see the plan it produces
-6. the same problem in the condensed form the R code uses, side by side
-7. one MPC problem at the real horizon, and the plan it gives
-8. the receding-horizon simulation loop
-9. the results and the plots
-
-The first time, install the packages:
-
-```
-julia --project=. -e 'using Pkg; Pkg.instantiate()'
-```
-
-Running the whole file at once also works and does everything top to bottom:
-
-```
-julia --project=. q5-9_mpc.jl
-```
-
-The first run takes a couple of minutes because the packages have to be
-precompiled; after that a full simulation takes about half a minute.
+`q*_mpc.jl` is meant to be run **interactively, block by block**: 
+- ctrl+shift+enter to run a single line in vscode 
 
 It writes two files:
 
