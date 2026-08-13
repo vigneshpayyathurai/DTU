@@ -1,14 +1,12 @@
 ## Installation 
 - Install the lattest version of julia for your OS :
 - https://julialang.org/downloads/
-- If using lvscode intall the julia extensions
-- From a terminal (or vscode terminal) activate the project locally
-  For this start julia from the terminal 
+- If using vscode intall the julia extensions
+- From a terminal (or vscode terminal) activate the project locally. For this start julia from the terminal 
 ```
   $ julia # You might need to add julia to your PATH variables 
 ```
-- Once julia open (you will see a welcome message), activate 
-  the local project, and instantiate (install all packages dependencies)
+- Once julia open (you will see a welcome message), activate the local project, and instantiate (thi installs all packages dependencies)
 ```
   julia> using Pkg 
   julia> Pkg.activate(".")
