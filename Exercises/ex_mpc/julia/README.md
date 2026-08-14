@@ -2,20 +2,42 @@
 - Install the lattest version of julia for your OS :
 - https://julialang.org/downloads/
 - If using vscode intall the julia extensions
-- From a terminal (or vscode terminal) activate the project locally. For this start julia from the terminal 
+- From a terminal (or vscode terminal), go to **this** folder (the one holding
+  `Project.toml`) and install the dependencies:
 ```
-  $ julia # You might need to add julia to your PATH variables 
-```
-- Once julia open (you will see a welcome message), activate the local project, and instantiate (thi installs all packages dependencies)
-```
-  julia> using Pkg 
-  julia> Pkg.activate(".")
+  $ cd path/to/Exercises/ex_mpc/julia
+  $ julia
+  julia> using Pkg
   julia> Pkg.instantiate()
+  julia> Pkg.precompile()
 ```
-- the last command will take time. It looks at the Project.toml and 
-  Manifest.toml files and install the exact packages (exact package
-  and exact version of the packages and all their dependencies). 
+  (you might need to add julia to your PATH variables)
+- this will take a long time — ten minutes or so is normal. It does two things:
+  * `instantiate` looks at the `Project.toml` and `Manifest.toml` files and
+    downloads the exact packages (exact version of every package and of all
+    their dependencies).
+  * `precompile` then builds the compilation caches for them, once, so the
+    scripts do not have to do it later.
 - Done! 
+
+**Make sure you are in the right folder.** `--project=.` (and `Pkg.activate(".")`
+inside the REPL) refers to the folder you started julia *from*. If you install
+from the repository root instead of from here, you create an empty environment
+there, nothing gets installed for the exercise, and the scripts will then spend
+several minutes precompiling on their first `include`. The scripts activate this
+folder themselves (`Pkg.activate(@__DIR__)`), so it is worth checking once that
+it holds what it should:
+```
+  julia> using Pkg; Pkg.status()
+```
+It should list CSV, DataFrames, Distributions, HiGHS, JuMP, Plots, RData and a
+few more, with nothing marked as missing.
+
+Note that even after this, the **first block you run in a fresh julia session is
+slow** (the first plot especially). That is julia compiling the exercise code
+itself, which is never cached; it is not a sign that something went wrong with
+the installation. Keep the same julia session alive while you work through the
+questions and everything after the first run is fast.
 
 ## Running it
 
