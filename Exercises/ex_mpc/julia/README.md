@@ -10,7 +10,7 @@
 ```
   julia> using Pkg 
   julia> Pkg.activate(".")
-  julia> Pkg.instantiate(".")
+  julia> Pkg.instantiate()
 ```
 - the last command will take time. It looks at the Project.toml and 
   Manifest.toml files and install the exact packages (exact package
